@@ -1506,3 +1506,29 @@ a:hover {
     animation: none !important;
   }
 }
+
+/* Prominent email booking calls to action on the home page. */
+.hero-actions .button-book,
+.contact-actions .button-book {
+  min-height: 64px;
+  min-width: min(220px, 100%);
+  max-width: 100%;
+  padding: 16px 30px;
+  font-size: 18px;
+  font-weight: 700;
+  justify-content: center;
+  white-space: normal;
+  box-sizing: border-box;
+}
+
+@media (max-width: 650px) {
+  .hero-actions .button-book {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+  }
+  .contact-actions .button-book {
+    width: 100%;
+    min-width: 0;
+  }
+}
